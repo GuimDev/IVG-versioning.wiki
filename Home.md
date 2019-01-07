@@ -42,9 +42,16 @@ Of : [AutoCategory_Integrations_Inventory_Grid_View.lua](https://github.com/Guim
 
 Version | Date
 -- | -- 
-fixed bug: igv will not show last item line if there's only one line …  | 29 Oct 2017
-add setting: category header height, ungrouped category name, toggle …  | 25 Oct 2017
-fixed integration with IGV | 24 Oct 2017
-fix igv integration issue | 17 Sep 2017
-integration fixed | 13 Sep 2017
-[update version to 1.03](https://github.com/GuimDev/AutoCategory/blob/153bb9622229922ee3caa26185a6dc74c946e3f5/AutoCategory_Integrations_Inventory_Grid_View.lua) **-> start with 2.0.5** | 13 Sep 2017
+[fixed bug: igv will not show last item line if there's only one line …][a7]  | 29 Oct 2017
+[add setting: category header height, ungrouped category name, toggle …][a6]  | 25 Oct 2017
+[fixed integration with IGV][a5] | 24 Oct 2017
+[fix igv integration issue][a3] | 17 Sep 2017
+[integration fixed][a2] | 13 Sep 2017
+[update version to 1.03][a1] **-> start with 2.0.5** | 13 Sep 2017
+
+[a6]:https://github.com/GuimDev/AutoCategory/commit/2dbc73a72268e8577866c4f781625318889d6a7e#diff-1ce5da09afa4b0b2983d6d7b5b28ed1d
+[a5]:https://github.com/GuimDev/AutoCategory/commit/ea6a3982d2b571223e35697ff9e76818dff6953d#diff-1ce5da09afa4b0b2983d6d7b5b28ed1d
+[a4]:https://github.com/GuimDev/AutoCategory/commit/c3e2e45f132c9253d0ce3d59feb332fd7f2641f1#diff-1ce5da09afa4b0b2983d6d7b5b28ed1d
+[a3]:https://github.com/GuimDev/AutoCategory/commit/61759825ace157ba4b8c6d199702b54c2c5c7740#diff-1ce5da09afa4b0b2983d6d7b5b28ed1d
+[a2]:https://github.com/GuimDev/AutoCategory/commit/8769e0a174c195f73f1397e50647fd07e9797723#diff-1ce5da09afa4b0b2983d6d7b5b28ed1d
+[a1]:https://github.com/GuimDev/AutoCategory/commit/153bb9622229922ee3caa26185a6dc74c946e3f5#diff-1ce5da09afa4b0b2983d6d7b5b28ed1d
