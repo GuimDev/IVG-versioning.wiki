@@ -51,8 +51,8 @@ Of : [AutoCategory_Integrations_Inventory_Grid_View.lua](https://github.com/Guim
 
 id | Description | Date | Util.lua modified ?
 -- | -- | -- | -- 
-v6 | [fixed bug: igv will not show last item line if there's only one line …][a6]  | 29 Oct 2017 |  
-v5 | [add setting: category header height, ungrouped category name, toggle …][a5]  | 25 Oct 2017 |  
+v6 | [fixed bug: igv will not show last item line…][a6]  | 29 Oct 2017 |  
+v5 | [add setting: catHeader height, category name, toggle …][a5]  | 25 Oct 2017 |  
 v4 | [fixed integration with IGV][a4] | 24 Oct 2017 | yes
 v3 | [fix igv integration issue][a3] | 17 Sep 2017 |  
 v2 | [integration fixed][a2] | 13 Sep 2017 | yes
