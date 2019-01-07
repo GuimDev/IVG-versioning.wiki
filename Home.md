@@ -49,7 +49,7 @@ Version | Date | util.lua | adapter.lua
 
 Of : [AutoCategory_Integrations_Inventory_Grid_View.lua](https://github.com/GuimDev/AutoCategory/commits/master/AutoCategory_Integrations_Inventory_Grid_View.lua)
 
-Check more details here : [IVG-integr-versioning-helper](https://github.com/GuimDev/AutoCategory/commits/IVGintVersHelper/), this branch split the files in 3 parts.
+Check more details here : [IVG-integr-versioning-helper](https://github.com/GuimDev/AutoCategory/tree/IVGintVersHelper/IVG-integr-versioning-helper] ( ([history](https://github.com/GuimDev/AutoCategory/commits/IVGintVersHelper/)), this branch split the files in 3 parts.
 
 id | Description | Date | Util.lua
 -- | -- | -- | -- 
