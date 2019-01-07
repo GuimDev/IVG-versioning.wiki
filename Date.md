@@ -2,6 +2,7 @@ Inventory Grid View change date :
 
 Version | Date
 -- | -- 
+2.0.9.0 | 04/11/18 01:15 AM
 2.0.8.0 | 10/23/17 09:20 PM
 2.0.7.0 | 09/25/17 09:42 PM
 2.0.6.0 | 09/22/17 03:06 AM
