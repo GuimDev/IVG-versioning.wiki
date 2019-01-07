@@ -29,6 +29,15 @@ Version | Date | util.lua | adapter.lua
 [2.0.8.0][208] | **10/23/17 09:20 PM** | [Modified][208u] |  
 [2.0.7.0][207] | 09/25/17 09:42 PM | | [Modified][207a] |  
 [2.0.6.0][206] | 09/22/17 03:06 AM | [Modified][206u] | [Modified][206a]
+[2.0.5.0][205] | **08/18/17 07:04 PM** | [util.lua][205u] | [adapter.lua][205a]
+
+[205u]:https://github.com/GuimDev/IVG-versioning/blob/ff0569a425f2e84421d0df1e9a4fe835104dc81e/util.lua
+[205u]:https://github.com/GuimDev/IVG-versioning/blob/ff0569a425f2e84421d0df1e9a4fe835104dc81e/adapter.lua
+
+## Before : 
+
+Version | Date | util.lua | adapter.lua
+-- | -- | -- | --
 [2.0.5.0][205] | **08/18/17 07:04 PM** | [Modified][205u] |  
 2.0.4.0 | 05/22/17 10:19 AM |  | 
 [2.0.3.0][203] | 02/10/17 06:36 AM |  | [Modified][203a]
