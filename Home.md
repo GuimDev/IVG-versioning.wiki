@@ -1,4 +1,4 @@
-# Inventory Grid View files change :
+# Inventory Grid View files change
 
 [209]:https://github.com/GuimDev/IVG-versioning/commit/932dc35395308fcb2828a7092fe9f8d142d2b414
 [209u]:https://github.com/GuimDev/IVG-versioning/commit/932dc35395308fcb2828a7092fe9f8d142d2b414#diff-b4cfb28827982f3e27fa99b5bf15c8e2
@@ -34,7 +34,7 @@ Version | Date | util.lua | adapter.lua
 [205util]:https://github.com/GuimDev/IVG-versioning/blob/ff0569a425f2e84421d0df1e9a4fe835104dc81e/util.lua
 [205adapter]:https://github.com/GuimDev/IVG-versioning/blob/ff0569a425f2e84421d0df1e9a4fe835104dc81e/adapter.lua
 
-## Before : 
+## Before
 
 Version | Date | util.lua | adapter.lua
 -- | -- | -- | --
@@ -45,7 +45,7 @@ Version | Date | util.lua | adapter.lua
 2.0.1.0 | 11/02/16 11:32 PM |  | 
 [2.0.0.0][200] | 10/21/16 03:29 AM | [Modified][200u] | [Modified][200a]
 
-# History :
+# History
 
 Of : [AutoCategory_Integrations_Inventory_Grid_View.lua](https://github.com/GuimDev/AutoCategory/commits/master/AutoCategory_Integrations_Inventory_Grid_View.lua)
 
