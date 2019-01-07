@@ -38,7 +38,7 @@ Version | Date | util.lua | adapter.lua
 
 # History :
 
-Of : [AutoCategory_Integrations_Inventory_Grid_View.lua](https://github.com/GuimDev/AutoCategory/commits/master/AutoCategory_Integrations_Inventory_Grid_View.lua) 
+Of : [AutoCategory_Integrations_Inventory_Grid_View.lua](https://github.com/GuimDev/AutoCategory/commits/master/AutoCategory_Integrations_Inventory_Grid_View.lua)
 
 Version | Date
 -- | -- 
@@ -47,4 +47,4 @@ add setting: category header height, ungrouped category name, toggle …  | 25 O
 fixed integration with IGV | 24 Oct 2017
 fix igv integration issue | 17 Sep 2017
 integration fixed | 13 Sep 2017
-[update version to 1.03](https://github.com/GuimDev/AutoCategory/blob/153bb9622229922ee3caa26185a6dc74c946e3f5/AutoCategory_Integrations_Inventory_Grid_View.lua) | 13 Sep 2017
+[update version to 1.03](https://github.com/GuimDev/AutoCategory/blob/153bb9622229922ee3caa26185a6dc74c946e3f5/AutoCategory_Integrations_Inventory_Grid_View.lua) **-> start with 2.0.5** | 13 Sep 2017
