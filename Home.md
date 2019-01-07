@@ -49,6 +49,8 @@ Version | Date | util.lua | adapter.lua
 
 Of : [AutoCategory_Integrations_Inventory_Grid_View.lua](https://github.com/GuimDev/AutoCategory/commits/master/AutoCategory_Integrations_Inventory_Grid_View.lua)
 
+Check more details here : https://github.com/GuimDev/AutoCategory/commits/IVGintVersHelper/IVG-integr-versioning-helper
+
 id | Description | Date | Util.lua
 -- | -- | -- | -- 
 v6 | [fixed bug: igv will not show last item line…][a6]  | 29 Oct 2017 |  
