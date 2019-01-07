@@ -49,13 +49,13 @@ Version | Date | util.lua | adapter.lua
 
 Of : [AutoCategory_Integrations_Inventory_Grid_View.lua](https://github.com/GuimDev/AutoCategory/commits/master/AutoCategory_Integrations_Inventory_Grid_View.lua)
 
-id | Description | Date | Util.lua modified ?
+id | Description | Date | Util.lua
 -- | -- | -- | -- 
 v6 | [fixed bug: igv will not show last item line…][a6]  | 29 Oct 2017 |  
-v5 | [add setting: catHeader height, category name, toggle …][a5]  | 25 Oct 2017 |  
-v4 | [fixed integration with IGV][a4] | 24 Oct 2017 | yes
+v5 | [add setting: catHeader height, catName, toggle …][a5]  | 25 Oct 2017 |  
+v4 | [fixed integration with IGV][a4] | 24 Oct 2017 | Modified 
 v3 | [fix igv integration issue][a3] | 17 Sep 2017 |  
-v2 | [integration fixed][a2] | 13 Sep 2017 | yes
+v2 | [integration fixed][a2] | 13 Sep 2017 | Modified 
 v1 | [update version to 1.03][a1] **-> start with 2.0.5** | 13 Sep 2017 |   
 
 [a6]:https://github.com/GuimDev/AutoCategory/commit/2dbc73a72268e8577866c4f781625318889d6a7e#diff-1ce5da09afa4b0b2983d6d7b5b28ed1d
